@@ -1,2 +1,2 @@
 # kafila-run-site
-Static homepage for Kafila Run (kafila-run.thevibecoder.co.in). No build step; Vercel serves the root.
+Next.js marketing site. `npm ci && npm run build`. Screenshots in docs/. Contact: support@thevibecoder.co.in
